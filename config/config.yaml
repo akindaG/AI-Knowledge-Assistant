@@ -1,0 +1,6 @@
+# API keys, model names, paths
+openai_api_key: "YOUR_OPENAI_KEY"
+embedding_model: "sentence-transformers/all-MiniLM-L6-v2"
+qa_model: "google/flan-t5-small"
+vector_store_path: "data/vector_store"
+ocr_lang: "eng"
