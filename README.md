@@ -14,19 +14,42 @@ An intelligent **AI-powered document assistant** that can read, understand, and 
 
 ---
 
-## 🏗️ Tech Stack
+---
 
-| Layer | Tools / Libraries |
-|-------|--------------------|
-| **Programming Language** | Python 3.10+ |
-| **ML / NLP Models** | Hugging Face Transformers, Sentence Transformers |
-| **Vector Search** | FAISS |
-| **Document Parsing** | PyMuPDF, pdfplumber |
-| **OCR** | Tesseract, OpenCV |
-| **UI** | Streamlit |
-| **Environment** | Virtualenv / venv |
+## 🚀 Tech Stack
+
+**Frontend:**  
+- Streamlit (Interactive Web Interface)  
+- HTML/CSS (via Streamlit components)
+
+**Backend & ML:**  
+- Python 3.10+  
+- PyMuPDF (PDF text extraction)  
+- FAISS (vector indexing for similarity search)  
+- Hugging Face Transformers (LLM — Falcon-7B-Instruct)  
+- SentenceTransformers (Embeddings)  
+
+**Infrastructure:**  
+- Virtual Environment (venv)  
+- Docker (for deployment)  
+- GitHub Actions (CI/CD ready)
 
 ---
+
+## ✨ Features
+
+- 📄 Upload and read multiple PDFs  
+- 🧠 Ask AI questions directly about document contents  
+- ⚡ Uses FAISS for fast semantic search  
+- 💬 LLM-powered context-based answers  
+- 📊 Token-efficient query optimization  
+- 🔒 Locally secure — your documents never leave your system  
+- 🧰 Modular codebase for easy extension (replace model or embedder)
+
+---
+
+## 🧩 Folder Structure Overview
+
 
 ## 🧩 Project Structure
 
